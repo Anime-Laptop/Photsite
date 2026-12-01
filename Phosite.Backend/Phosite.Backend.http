@@ -1,0 +1,6 @@
+@Phosite.Backend_HostAddress = http://localhost:5230
+
+GET {{Phosite.Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
